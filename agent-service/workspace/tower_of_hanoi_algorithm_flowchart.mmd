@@ -1,0 +1,10 @@
+
+graph TD;
+    A[Start: Disk Number n > 0] --> B{n == 1?};
+    B -- Yes --> C[Move disk from Source to Target];
+    C --> D[End];
+    B -- No --> E[Reduce n by 1];
+    E --> F[Call Tower of Hanoi for Source to Auxiliary];
+    F --> G[Move disk from Source to Target];
+    G --> H[Call Tower of Hanoi for Auxiliary to Target];
+    H --> D;

@@ -1,0 +1,78 @@
+{
+  "workflow_name": "Enhanced Hierarchical Workflow",
+  "start_time": 1754984494.917008,
+  "end_time": 1754984555.767714,
+  "total_duration_ms": 60850.70610046387,
+  "total_steps": 2,
+  "nodes_executed": [
+    {
+      "node_name": "research_team",
+      "agent_type": "Research Team",
+      "duration_ms": 35438.16328048706,
+      "status": "completed",
+      "error_message": ""
+    },
+    {
+      "node_name": "writing_team",
+      "agent_type": "Writing Team (chart_generation)",
+      "duration_ms": 25253.368139266968,
+      "status": "completed",
+      "error_message": ""
+    }
+  ],
+  "state_transitions": [
+    {
+      "timestamp": 1754984495.07508,
+      "from_state": "supervisor",
+      "to_state": "research_team",
+      "reason": "Supervisor decision: research_team",
+      "state_data": {
+        "next": "research_team"
+      },
+      "step": 1
+    },
+    {
+      "timestamp": 1754984530.513296,
+      "from_state": "research_team",
+      "to_state": "supervisor",
+      "reason": "Research complete",
+      "state_data": {
+        "research_status": "complete"
+      },
+      "step": 2
+    },
+    {
+      "timestamp": 1754984530.513824,
+      "from_state": "supervisor",
+      "to_state": "writing_team",
+      "reason": "Supervisor decision: writing_team",
+      "state_data": {
+        "next": "writing_team"
+      },
+      "step": 3
+    },
+    {
+      "timestamp": 1754984555.767225,
+      "from_state": "writing_team",
+      "to_state": "supervisor",
+      "reason": "chart_generation completed",
+      "state_data": {
+        "charts_status": "complete",
+        "writing_status": "complete",
+        "file_processing_status": "complete"
+      },
+      "step": 4
+    },
+    {
+      "timestamp": 1754984555.767703,
+      "from_state": "supervisor",
+      "to_state": "FINISH",
+      "reason": "Supervisor decision: FINISH",
+      "state_data": {
+        "next": "FINISH"
+      },
+      "step": 5
+    }
+  ],
+  "final_result": "FINAL ANSWER: I have created a flowchart visualization for the Tower of Hanoi algorithm using Mermaid. This visualization outlines the recursive process involved in solving the Tower of Hanoi problem. \n\nYou can view this flowchart using the files provided:\n- [Mermaid Diagram File](sandbox:/workspace/tower_of_hanoi_algorithm_flowchart.mmd) \n- [Markdown Description with Diagram](sandbox:/workspace/tower_of_hanoi_algorithm_flowchart.md)\n\nTo view and interact with the flowchart, you can:\n1. Use the [Mermaid Live Editor](https://mermaid.live) to paste the contents of `tower_of_hanoi_algorithm_flowchart.mmd`.\n2. Or view the markdown file in a compatible editor that supports Mermaid diagrams, such as GitHub or VS Code with Mermaid extensions. \n\nThis will give you a clear, visual understanding of how the Tower of Hanoi algorithm progresses step by step."
+}
