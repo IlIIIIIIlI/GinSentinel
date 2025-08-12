@@ -1,0 +1,107 @@
+{
+  "workflow_name": "Enhanced Hierarchical Workflow",
+  "start_time": 1754983702.8198578,
+  "end_time": 1754983740.273957,
+  "total_duration_ms": 37454.09917831421,
+  "total_steps": 3,
+  "nodes_executed": [
+    {
+      "node_name": "research_team",
+      "agent_type": "Research Team",
+      "duration_ms": 13309.751033782959,
+      "status": "completed",
+      "error_message": ""
+    },
+    {
+      "node_name": "writing_team",
+      "agent_type": "Writing Team (chart_generation)",
+      "duration_ms": 12287.63222694397,
+      "status": "completed",
+      "error_message": ""
+    },
+    {
+      "node_name": "writing_team",
+      "agent_type": "Writing Team (chart_generation)",
+      "duration_ms": 11681.765079498291,
+      "status": "completed",
+      "error_message": ""
+    }
+  ],
+  "state_transitions": [
+    {
+      "timestamp": 1754983702.993571,
+      "from_state": "supervisor",
+      "to_state": "research_team",
+      "reason": "Supervisor decision: research_team",
+      "state_data": {
+        "next": "research_team"
+      },
+      "step": 1
+    },
+    {
+      "timestamp": 1754983716.303374,
+      "from_state": "research_team",
+      "to_state": "supervisor",
+      "reason": "Research complete",
+      "state_data": {
+        "research_status": "complete"
+      },
+      "step": 2
+    },
+    {
+      "timestamp": 1754983716.303725,
+      "from_state": "supervisor",
+      "to_state": "writing_team",
+      "reason": "Supervisor decision: writing_team",
+      "state_data": {
+        "next": "writing_team"
+      },
+      "step": 3
+    },
+    {
+      "timestamp": 1754983728.59138,
+      "from_state": "writing_team",
+      "to_state": "supervisor",
+      "reason": "chart_generation completed",
+      "state_data": {
+        "charts_status": "processing",
+        "writing_status": "complete",
+        "file_processing_status": "not_needed"
+      },
+      "step": 4
+    },
+    {
+      "timestamp": 1754983728.5918021,
+      "from_state": "supervisor",
+      "to_state": "writing_team",
+      "reason": "Supervisor decision: writing_team",
+      "state_data": {
+        "next": "writing_team"
+      },
+      "step": 5
+    },
+    {
+      "timestamp": 1754983740.273588,
+      "from_state": "writing_team",
+      "to_state": "supervisor",
+      "reason": "chart_generation completed",
+      "state_data": {
+        "charts_status": "complete",
+        "writing_status": "complete",
+        "file_processing_status": "complete"
+      },
+      "step": 6
+    },
+    {
+      "timestamp": 1754983740.27394,
+      "from_state": "supervisor",
+      "to_state": "FINISH",
+      "reason": "Supervisor decision: FINISH",
+      "state_data": {
+        "next": "FINISH"
+      },
+      "step": 7
+    }
+  ],
+  "final_result": "It seems there's a persistent issue with creating an algorithm visualization. However, we successfully created a flowchart that represents the process of solving the Tower of Hanoi. You can view the flowchart with the following files:\n\n- **Flowchart Title**: Tower of Hanoi Flowchart\n- **Mermaid File**: [tower_of_hanoi_flowchart.mmd](sandbox:/workspace/tower_of_hanoi_flowchart.mmd)\n- **Markdown with Diagram**: [tower_of_hanoi_flowchart.md](sandbox:/workspace/tower_of_hanoi_flowchart.md)\n\nYou can use these files to visualize the flowchart in any compatible viewer, such as the [Mermaid Live Editor](https://mermaid.live).\n\nI apologize for the inconvenience with the algorithm visualization portion. If you need it specifically, please let us know to attempt different approaches.\n\nFINAL ANSWER: I have provided a flowchart for the Tower of Hanoi process, saved in mermaid format and markdown for easy viewing. Please check the provided files for visualization."
+}

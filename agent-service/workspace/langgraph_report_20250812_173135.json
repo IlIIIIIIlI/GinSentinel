@@ -1,0 +1,78 @@
+{
+  "workflow_name": "Enhanced Hierarchical Workflow",
+  "start_time": 1754983854.651469,
+  "end_time": 1754983895.2847822,
+  "total_duration_ms": 40633.31317901611,
+  "total_steps": 2,
+  "nodes_executed": [
+    {
+      "node_name": "research_team",
+      "agent_type": "Research Team",
+      "duration_ms": 28912.588119506836,
+      "status": "completed",
+      "error_message": ""
+    },
+    {
+      "node_name": "writing_team",
+      "agent_type": "Writing Team (chart_generation)",
+      "duration_ms": 11570.243120193481,
+      "status": "completed",
+      "error_message": ""
+    }
+  ],
+  "state_transitions": [
+    {
+      "timestamp": 1754983854.801035,
+      "from_state": "supervisor",
+      "to_state": "research_team",
+      "reason": "Supervisor decision: research_team",
+      "state_data": {
+        "next": "research_team"
+      },
+      "step": 1
+    },
+    {
+      "timestamp": 1754983883.7136698,
+      "from_state": "research_team",
+      "to_state": "supervisor",
+      "reason": "Research complete",
+      "state_data": {
+        "research_status": "complete"
+      },
+      "step": 2
+    },
+    {
+      "timestamp": 1754983883.714026,
+      "from_state": "supervisor",
+      "to_state": "writing_team",
+      "reason": "Supervisor decision: writing_team",
+      "state_data": {
+        "next": "writing_team"
+      },
+      "step": 3
+    },
+    {
+      "timestamp": 1754983895.284302,
+      "from_state": "writing_team",
+      "to_state": "supervisor",
+      "reason": "chart_generation completed",
+      "state_data": {
+        "charts_status": "complete",
+        "writing_status": "complete",
+        "file_processing_status": "complete"
+      },
+      "step": 4
+    },
+    {
+      "timestamp": 1754983895.28477,
+      "from_state": "supervisor",
+      "to_state": "FINISH",
+      "reason": "Supervisor decision: FINISH",
+      "state_data": {
+        "next": "FINISH"
+      },
+      "step": 5
+    }
+  ],
+  "final_result": "I've created a flowchart diagram to illustrate the Tower of Hanoi solution process. The flowchart depicts the following steps:\n1. Determine the number of disks.\n2. Move the top \\( n-1 \\) disks from the source rod to the auxiliary rod.\n3. Move the nth disk from the source rod to the destination rod.\n4. Move the \\( n-1 \\) disks from the auxiliary rod to the destination rod.\n5. Repeat the above steps until all disks are moved.\n\nYou can download and view the diagrams using the links below:\n- [Mermaid Flowchart Code](sandbox:/workspace/tower_of_hanoi_flowchart.mmd)\n- [Markdown with Flowchart](sandbox:/workspace/tower_of_hanoi_flowchart.md)\n\nFINAL ANSWER: A flowchart diagram illustrating the Tower of Hanoi solution process has been created and saved for viewing with Mermaid tools."
+}

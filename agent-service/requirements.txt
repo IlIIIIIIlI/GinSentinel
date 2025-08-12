@@ -1,0 +1,33 @@
+# Core LangGraph dependencies
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+langchain-community>=0.3.0
+langchain-experimental>=0.3.0
+langchain-tavily>=0.2.0
+
+# Data processing and visualization
+matplotlib>=3.7.0
+plotly>=5.15.0
+seaborn>=0.12.0
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Web scraping and utilities
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# Development dependencies
+pytest>=7.4.0
+black>=23.0.0
+isort>=5.12.0
+flake8>=6.0.0
+mypy>=1.5.0
+
+# Optional but recommended
+jupyter>=1.0.0
+ipython>=8.0.0

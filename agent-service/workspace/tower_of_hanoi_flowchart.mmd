@@ -1,0 +1,11 @@
+
+graph TD;
+    Start(Determine number of disks);
+    Move1[Move the top n-1 disks from Source to Auxiliary];
+    Move2[Move the nth disk from Source to Destination];
+    Move3[Move the n-1 disks from Auxiliary to Destination];
+    End[Repeat above steps until all disks are moved];
+    Start --> Move1;
+    Move1 --> Move2;
+    Move2 --> Move3;
+    Move3 --> End;
